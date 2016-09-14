@@ -2,7 +2,7 @@
 <div class="container">
   <h1>Timeout-Dialog.js</h1>
   <p><strong>Timeout-dialog.js</strong> is a JQuery plugin that displays a timeout popover after a certain period of time. The timeout dialog should be used whenever you want to display to the user that the logged in session is about to expire. It creates a light box with a countdown and options to stay signed in or sign out.</p>
-  <p>You can download the timeout-dialog.js project from <a href="http://github.com/rigoneri/timeout-dialog.js">GitHub</a>.</p>
+
   <h2>Examples</h2>
   <div>
     <a href="javascript:void(0)" id="timeout-example">Coming Soon:  Click Here to See Demo</a>

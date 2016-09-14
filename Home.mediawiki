@@ -95,7 +95,7 @@
     </tbody>
   </table>
 
-<code>
+```javascript
 
 $(function () {
  $("#timeout-example").click(function(e) {
@@ -104,4 +104,4 @@ $(function () {
  });
 });
 
-</code>
+```

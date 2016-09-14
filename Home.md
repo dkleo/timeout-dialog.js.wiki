@@ -5,7 +5,7 @@
   <p>You can download the timeout-dialog.js project from <a href="http://github.com/rigoneri/timeout-dialog.js">GitHub</a>.</p>
   <h2>Examples</h2>
   <div>
-    <a href="#" id="timeout-example">Click Here to See Demo</a>
+    <a href="javascript:void(0)" id="timeout-example">Coming Soon:  Click Here to See Demo</a>
   </div>
   <h2>How to use</h2>
   <code class="code">$.timeoutDialog();</code>

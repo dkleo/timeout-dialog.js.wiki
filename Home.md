@@ -100,7 +100,7 @@
 $(function () {
  $("#timeout-example").click(function(e) {
    e.preventDefault();
-   $.timeoutDialog({timeout: 1, countdown: 60, logout_redirect_url: 'https://github.com/rigoneri/timeout-dialog.js', restart_on_yes: false});
+   $.timeoutDialog({timeout: 1, countdown: 60, logout_redirect_url: 'https://github.com/dkleo/timeout-dialog.js', restart_on_yes: false});
  });
 });
 
